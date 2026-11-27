@@ -1,0 +1,6 @@
+{
+  "name": "VPN QR — Генератор QR-кодов",
+  "description": "Генератор scannable QR-кодов для VLESS-ссылок с выгрузкой PNG, ZIP и автономного HTML.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
